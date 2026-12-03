@@ -6,18 +6,17 @@ __This is also bold text using underscore__
 
 *This is an italic text*
 
-_This is also an italic text_
+_This is also an italix text_
 
 ~~This is a strikethrough line~~
 
-The command `git push` helps to synchronize our local changes with github
+The command `git push` helps to synchronize our local changes with github 
 
-```javascript
+```Javascript
 var foo = function (bar) {
   return bar++;
-};
+}
 ```
-
-```java
-System.out.println("Hello World")
+```Java
+System.out.println("Hello World");
 ```
